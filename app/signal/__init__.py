@@ -1,0 +1,1 @@
+from app.signal.signale import Signalc

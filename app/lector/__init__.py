@@ -1,0 +1,1 @@
+from app.lector.lector import Lector

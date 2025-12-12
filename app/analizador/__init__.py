@@ -1,0 +1,1 @@
+from app.analizador.petra import Analizador_petra
